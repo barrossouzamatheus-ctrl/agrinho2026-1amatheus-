@@ -1,11 +1,252 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Agrinho: Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* Estilos Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f9f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background-color: #2e6f40;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+        }
+
+        .logo span {
+            color: #8ed081;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #8ed081;
+        }
+
+        /* Banner Principal */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #8ed081;
+            color: #2e6f40;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #2e6f40;
+        }
+
+        /* Seções de Conteúdo */
+        section {
+            padding: 60px 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #2e6f40;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        /* Grid de Pilares */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid #2e6f40;
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #2e6f40;
+        }
+
+        /* Sobre o Agrinho */
+        #agrinho {
+            background-color: #e8f5e9;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1e4629;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Projeto<span>Agrinho</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#agrinho">O Programa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Agro: Forte e Sustentável</h2>
+            <p>Cultivando o conhecimento hoje para garantir o alimento e a preservação do amanhã.</p>
+            <a href="#pilares" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="container">
+        <h2 class="section-title">Os Pilares do Futuro</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Tecnologia no Campo</h3>
+                <p>O uso de drones, sensores e inteligência artificial otimiza a produção, reduz o desperdício de água e evita o uso desnecessário de insumos.</p>
+            </div>
+            <div class="card">
+                <h3>Preservação Ambiental</h3>
+                <p>Práticas como o plantio direto, rotação de culturas e a proteção das áreas de preservação permanente (APPs) garantem o equilíbrio do ecossistema.</p>
+            </div>
+            <div class="card">
+                <h3>Impacto Social</h3>
+                <p>Valorizar o produtor rural e fixar o jovem no campo com qualidade de vida e educação transforma a realidade das comunidades agrícolas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="agrinho">
+        <div class="container">
+            <h2 class="section-title">O Programa Agrinho</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>O <strong>Agrinho</strong> é uma iniciativa fundamental que leva a realidade do campo para dentro das escolas. Ele estimula a criatividade, a pesquisa e o desenvolvimento de soluções sustentáveis entre os estudantes.</p>
+                    <p>Através deste projeto, aprendemos que a força do agro não está apenas na quantidade produzida, mas no respeito à terra, à biodiversidade e aos recursos naturais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 - Desenvolvido para o Concurso Agrinho. Agro Forte, Futuro Sustentável.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
